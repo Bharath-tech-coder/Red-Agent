@@ -248,9 +248,9 @@ After analysis, the system generates an SVG-rendered operational flowchart mappi
 
 | Phase | Focus | Capabilities |
 |-------|-------|-------------|
-| **Phase 1** — Enhanced Intelligence | Deeper analysis | Historical benchmark comparisons (compare your S-1 against 500 past IPO filings), industry-specific red team profiles (healthcare, fintech, defense), and multi-document analysis (cross-reference pitch deck against financials) |
-| **Phase 2** — Collaboration | Team workflows | Live boardroom mode (shared analysis with role-based annotations), export to PDF/PowerPoint for committee distribution, integration with existing GRC platforms, and Slack/Teams notifications for critical findings |
-| **Phase 3** — Continuous Monitoring | Ongoing protection | Continuous document monitoring (re-analyze when source documents change), regulatory change alerts mapped to existing findings, competitive intelligence feeds updating Competitor Agent context in real time, and historical trend analysis across quarterly submissions |
+| **Phase 1**  Enhanced Intelligence | Deeper analysis | Historical benchmark comparisons (compare your S-1 against 500 past IPO filings), industry-specific red team profiles (healthcare, fintech, defense), and multi-document analysis (cross-reference pitch deck against financials) |
+| **Phase 2**  Collaboration | Team workflows | Live boardroom mode (shared analysis with role-based annotations), export to PDF/PowerPoint for committee distribution, integration with existing GRC platforms, and Slack/Teams notifications for critical findings |
+| **Phase 3**  Continuous Monitoring | Ongoing protection | Continuous document monitoring (re-analyze when source documents change), regulatory change alerts mapped to existing findings, competitive intelligence feeds updating Competitor Agent context in real time, and historical trend analysis across quarterly submissions |
 
 ---
 

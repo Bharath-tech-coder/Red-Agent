@@ -1,4 +1,4 @@
-# RedTeam AI — Adversarial Decision Intelligence Agent
+# RedTeam AI - Adversarial Decision Intelligence Agent
 
 ### An AI system that attacks your strategy before the market does.
 
@@ -7,8 +7,6 @@
 ![Gemini](https://img.shields.io/badge/Gemini_AI-Multi--Model-8E75B2?style=for-the-badge&logo=google&logoColor=white)
 ![Multi-Agent](https://img.shields.io/badge/Architecture-Multi--Agent-ff6b6b?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Submitted-22c55e?style=for-the-badge)
-
-> **[Live Demo](#demo--usage)** · **[Architecture](#architecture)** · **[Technical Highlights](#technical-highlights)**
 
 ---
 
@@ -106,14 +104,14 @@ flowchart LR
 ### Workflow
 
 ```
-┌──────────────────────────────────────────────────────────┐
-│  1. Upload        Drop a PDF, Markdown, Word, or TXT     │
+┌───────────────────────────────────────────────────────────┐
+│  1. Upload        Drop a PDF, Markdown, Word, or TXT      │
 │  2. Launch        Click "Run Red Team Analysis"           │
 │  3. Watch         Agents attack in parallel (live stream) │
 │  4. Review        Risk score · Verdict · Top 3 questions  │
 │  5. Drill down    Ask the Red Team follow-up questions    │
 │  6. Decide        Act on findings with full context       │
-└──────────────────────────────────────────────────────────┘
+└───────────────────────────────────────────────────────────┘
 ```
 
 <!-- Screenshots: replace with actual captures -->
@@ -154,7 +152,7 @@ RedTeam AI ships with a built-in WeWork S-1 demo that reconstructs the $47 billi
 ```
 ┌─────────────────────────────────────────────────────────────────────┐
 │                          FRONTEND (React 18 + TypeScript)           │
-│   LoginView → DashboardView → AnalysisView (SSE streaming)         │
+│   LoginView → DashboardView → AnalysisView (SSE streaming)          │
 │   Components: NewAnalysisCard · AgentPanel · VulnerabilityReport    │
 │               QAChat · RemediationDiagram · SeverityBadge           │
 └───────────────────────────────┬─────────────────────────────────────┘
@@ -163,14 +161,14 @@ RedTeam AI ships with a built-in WeWork S-1 demo that reconstructs the $47 billi
 │                          BACKEND (FastAPI)                          │
 │                                                                     │
 │   POST /analyze ──► RAG Indexer ──► Parallel Agent Execution        │
-│                                      ┌─────────────────┐            │
-│                                      │  ParallelAgent   │            │
-│                                      │  ┌─── CFO ────┐  │            │
-│                                      │  ├── Market ──┤  │            │
-│                                      │  ├── Legal ───┤  │            │
-│                                      │  ├── Compet. ─┤  │            │
-│                                      │  └── Exec. ───┘  │            │
-│                                      └────────┬────────┘            │
+│                                      ┌──────────────────┐           │
+│                                      │  ParallelAgent   │           │
+│                                      │  ┌─── CFO ────┐  │           │
+│                                      │  ├── Market ──┤  │           │
+│                                      │  ├── Legal ───┤  │           │
+│                                      │  ├── Compet. ─┤  │           │
+│                                      │  └── Exec. ───┘  │           │
+│                                      └────────┬─────────┘           │
 │                                               ▼                     │
 │                                      Synthesis Agent                │
 │                                               ▼                     │
@@ -184,7 +182,7 @@ RedTeam AI ships with a built-in WeWork S-1 demo that reconstructs the $47 billi
 │                          RAG LAYER                                  │
 │   Layer 1: Decision Document Index (Vertex AI Vector Search)        │
 │   Layer 2: Internal Company Context Index                           │
-│   Chunking: 512 tokens, 64-token overlap, domain keyword tagging   │
+│   Chunking: 512 tokens, 64-token overlap, domain keyword tagging    │
 │   Fallback: In-memory keyword search when Vertex AI unavailable     │
 └─────────────────────────────────────────────────────────────────────┘
 ```
